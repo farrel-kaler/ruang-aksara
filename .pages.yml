@@ -5,56 +5,53 @@ content:
     path: data/jurnal.json
     fields:
       - name: edisi
-        label: Keterangan Edisi (Header Atas)
+        label: Keterangan Edisi
         type: string
       - name: artikel
         label: Daftar Esai & Tulisan
-        type: list
+        type: object
+        list: true
         fields:
           - name: judul
             label: Judul Tulisan
             type: string
           - name: rubrik
-            label: Rubrik / Kategori
-            type: select
-            options:
-              values:
-                - Esai
-                - Filsafat
-                - Kritik Sastra
+            label: Rubrik
+            type: string
           - name: folio
-            label: Nomor Folio (Contoh: Folio I)
+            label: Nomor Folio
             type: string
           - name: subjudul
-            label: Subjudul / Pengantar Singkat
+            label: Subjudul
             type: string
           - name: penulis
             label: Nama Penulis
             type: string
           - name: waktu_baca
-            label: Estimasi Waktu Baca (Contoh: VIII Menit)
+            label: Waktu Baca
             type: string
           - name: kutipan
-            label: Kutipan Filosofis (Opsional)
+            label: Kutipan Filosofis
             type: text
           - name: sumber_kutipan
-            label: Sumber Kutipan (Opsional)
+            label: Sumber Kutipan
             type: string
           - name: isi
-            label: Isi Tulisan Lengkap (Pisahkan paragraf dengan Enter 2x)
-            type: rich-text
+            label: Isi Tulisan Lengkap
+            type: text
           - name: catatan_kaki
-            label: Catatan Kaki / Marginalia (Opsional)
+            label: Catatan Kaki
             type: text
       - name: epigram
         label: Antologi Puisi & Epigram
-        type: list
+        type: object
+        list: true
         fields:
           - name: nomor
-            label: Nomor / Judul Epigram (Contoh: Epigram XIV)
+            label: Nomor Epigram
             type: string
           - name: bait
-            label: Bait Puisi / Epigram
+            label: Bait Puisi
             type: text
           - name: keterangan
             label: Keterangan Edisi
